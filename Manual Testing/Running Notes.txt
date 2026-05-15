@@ -1,0 +1,387 @@
+Software Testing Tools:
+------------------
+
+IT Company: TCS IBM 
+----------
+Business:Offline and Online
+
+Application:It Company
+
+Client: Requirements:Money and Time 
+
+Quality App:
+
+BackEnd:
+
+FrontEnd:UI 
+1.Development:Software Developers.
+Coding:
+
+2.Testing:Software Test Engineers/QA.
+To test the given app is quality or not.
+
+1.Manual Testing:5th [100% Human Efforts]
+To test the app without using any tools.
+100% Manual without using Automation:Yes 
+FirstTime:Quality:Delivery
+
+Text+Status+Voice+
+
+
+2.Automation Testing:6th[Human+Tools]
+To test the app by using automation tools.
+
+100%:No 
+
+Script[Re-Use]:Core Java+Selenium
+
+Selenium with Java:
+
+
+
+App:
+
+Quality:
+
+Defect:
+
+New App:
+
+New Features:
+
+3.Delivery:
+
+
+Software Testing:
+----------------
+The developers developed app is working according to given requirements or not.
+
+Role:Software Test Engineer[STE]/QA Engineer
+
+Developed App == Requirements
+
+Quality App:Working as per given requirements.
+
+Developed App != Requirements
+
+Defect App:Not Working as per given requirements.
+
+To report to developers.
+
+Excepted Result:
+Actual Result:
+
+Client/Requirements: Company
+To delivery quality app to Client.
+Report:
+Fix/Slove:
+Re-Test:Pass/Fail 
+Close 
+Re-Open
+Fix 
+Re-Test
+Close
+Re-Open
+
+Accepect
+Reject:Re-Test:Close 
+
+
+Developer: Develop
+QA Engineer: Test 
+
+WhiteBox Testing:Developers:Code Level[BackEnd]
+
+BlackBox Testing:QA:App Level[FrontEnd]
+
+Customer
+
+Test Cases:Pass--Fail
+
+1.Positive:VU VP Open
+
+2.Negative:WU WP Error Message
+
+Requirements:
+New App:
+Enhansments/Modifications/Upgrade:
+
+
+Project Manager:
+Developer: Development & Defect Fixing
+DL,Team 
+QA: TL/QL Team ; MTE & ATE 
+Delivery:
+
+
+SDLC:Software Development Life Cycle
+
+Phase1:Requirements Gathering[BA,Marketing]
+BRS:
+
+Phase2:Requirements Analysis:
+SRS:
+Project Manager: PMP 
+
+Phase3:Design [SA]
+UML:
+HLLD:Complete Project
+LLDD:Each Page 
+
+Phase4:Development/Coding [Software Developers]
+FRS:Functional Requirements Specification Document.
+Coding:
+White Box Testing:
+Build:
+
+Phase5:QA/Software Testing:
+STLC:Software Testing Life Cycle
+
+Phase1:Requirements Analysis
+BRS SRS FRS HLDD LLDD PMP 
+Phase2:Test Plan: Test Lead or Manager 
+Phase3:Test Senarios and Test Cases 
+Test Steps: TestData: ExceptedResult: ActualResult: P/F
+Phase4:Test Execution:Build 
+Test Result: Pass or Fail 
+
+Defect or Bug Life Cycle:
+--------------------
+Manual or Automation:Jira 
+Jira: Defect Management Tool
+1.Bug Report
+2.Bug Tracking
+3.Bug ReTest
+4.Bug Close
+5.Bug ReOpen 
+
+Phase5: Test Closure/SignOff
+
+Phase6:Delivery/Deployment
+
+Phase7:Enhansments/Problem-Solving
+
+SDLC Models:
+-----------
+1.WaterFall:100Req:6M 
+-------
+-------
+2.Agile Model:Sprint:2 to 4Weeks
+Sprint1:10Req:20days:Develop-Test-Delivery
+Sprint2:15days-12Req:
+
+Features:
+
+Software Testing:
+------------
+To test the developers developed app is working according to client requirements or not. 
+
+Two Ways to test the App:
+---------
+1.Manual Testing:
+To test the app manually, without using any tools. 
+
+2.Automation Testing:
+To test the app by using automation tools. 
+Selenium with Java
+
+Quality App:Working as per requirements.
+Defect App:Not working as per requirements.
+
+Goal:To delivery quality app to client.
+
+Software:
+
+Hard Copy/HardWare
+Soft Copy/Software
+
+Nature of App:
+Amazon FlipKart 
+PhonePay, Gpay 
+Swigy Zomato
+
+Application Softwares:
+--------------
+1.Web App:Browser IRCTC
+URL:www.amazon.in
+https://www.amazon.in/
+
+Local
+Cloud:Online[Wireless]
+
+Client-Server
+User[Client]:Request->Process[Functing]->Response
+60 to 70%
+
+Web App Testing:
+
+2.DeskTop:
+--------
+.exe 
+
+3.Mobile App::
+----------
+.apk 
+
+Browsers:Microsoft Edge,Google Chrome,Mozilla FireFox
+Operating System:Windows Mac 
+Mobile:Andriod ios  
+
+System App:
+Third Party:
+
+Project:New Enhansments Problem-Solving
+Developer and Test Engineer
+
+Life Cycles[Stages/Phase]:Human 
+Domains:Nature of Application
+E-Commerce:Amazon FlipKart etc...
+Banking:SBI HDFC ICICI etc...
+Online Meetings:Zoom GMeet Teams 
+Travels:TSRTC APSRTC 
+
+1.SDLC: Software Development Life Cycle
+---------------
+1.Requirements Gathering:
+Input:Client
+Client:Requirements
+Business Analyst[BA]:
+Business Requirements Specification Document[BRSD]:
+Raw Requirements
+Budget:
+Duration:
+OutCome:BRS
+
+2.Requirements Analysis:
+---------------
+Input:BRS 
+
+High Level Managers:CEO PM BA Dev QA DM 
+SRSD:Software Requirement Specification Document
+OutCome:SRS 
+Project Manager:
+PMP:Project Management Plan 
+
+3.Design: UML
+Input:BRS,SRS,PMP
+Software Architects:
+
+HLDD:
+
+LLDD:
+OutCome:HLDD,LLDD
+
+4.Development: Developers
+Input:SRS,PMP,HLDD,LLDD 
+FRSD:Functional Requirements Specification Document
+Coding:
+WhiteBox Testing:
+URL: 
+Build: URL 
+
+5.Testing:QA:
+---------------
+STLC:
+---
+
+6.Delivery and Maintainence:
+Delivery Managers 
+
+SDLC Models:
+1.WaterFall:Step-By-Step
+1.Requirements Gathering: OutCome
+2.Requirements Analysis: OutCome
+
+100Req:2Yrs 10Req
+Gathering:3M 
+Analysis:2M 
+Design:5M 
+Development:10M 
+Testing:
+
+2.Agile Model:
+--------------
+Iterative Model: 
+
+100Req:Parts 
+
+Sprint:2 to 4Weeks
+
+Duration:20days:10Req
+RG RA Design Develop Test Delivery
+
+Sprint2:Duration:3Weeks:15days:10Req
+RG RA Design Develop Test Delivery
+
+Sprint BackLogs:
+
+Jira:
+
+
+2.STLC:Software Testing Life Cycle
+Manual:Manual Test Engineer
+--------------------------
+1.Requirements Analysis
+2.Test Planning[TL/TM]
+3.Test Scenarios and Test Cases[Test Script]
+4.Test Environment SetUp
+5.Test Excution[Test Result:Pass/Fail]
+Defect/Bug Life Cycle:
+-------------------
+1.Defect Reporting[Developer]
+2.Defect Status Tracking
+3.Defect ReTesting[Test Result:Pass/Fail]
+A.Defect Re-Open
+B.Defect ReTest[Test Result:Pass/Fail]
+a.Defect Re-Open
+4.Defect Close
+6.Test Closure/SignOff
+
+Test Cases[100]:Excution[Test Result:Pass/Fail]
+20Defcts:Close 
+80+20=100 Pass:Quality
+
+
+ATLC:Automation Test Engineer
+
+3.Bug/Defect Life Cycle:
+
+User Interface Testing[UI]:Non-Functional
+Low Severity:Color of Login Button
+
+Functional:
+High Severity:VEmail VPwd:Not Opened
+
+Ways:
+1.Manual 2.Automation
+1.WhiteBox 2.BlackBox
+1.Functional 2.Non-Functional
+
+STLC:
+---
+1.Requirements Analysis:
+------------------
+BRSD FRSD HLDD PMP TP 
+
+Review and Aprovel:
+
+Roles:
+------
+Software Test Engineer[Manual&Automation]
+Sr.Software Test Engineer[Manual&Automation]
+Test Lead: Single Project 
+Test Manager:Multiple Projects
+
+Private:
+
+GUI:Text[A to Z, a to z, 0 to 9, SS(!@#$%^^&*)
+Images 
+Video and Audio
+Animations
+
+Operating System:
+CUI:Command User Interface[Only Text]
+MS DOS Commands,Unix Linux
+
+GUI:Graphical User Interface
+Windows, Mac Books 
